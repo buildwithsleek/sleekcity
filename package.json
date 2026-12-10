@@ -1,0 +1,11 @@
+{
+  "name": "sleek-city-online",
+  "version": "2.0.0",
+  "description": "Sleek City - a free 3D open-world driving game with online multiplayer (Cloudflare Workers + Durable Objects)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "deploy": "npx wrangler@latest deploy"
+  }
+}
