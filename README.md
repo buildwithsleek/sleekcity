@@ -43,12 +43,6 @@ The full list is in the game: **Menu → How to play & controls**.
 
 The server checks checkpoint order, laps, finish order, times, deliveries and rewards, and rejects teleports and impossible speeds. It does not simulate full physics, so this is friends-and-fun level protection, not esports anti-cheat.
 
-## 💡 Good to know
-
-- Free-plan limits are set by Cloudflare and can change: see the [Durable Objects pricing](https://developers.cloudflare.com/durable-objects/platform/pricing/) and [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) pages.
-- Driving on a phone needs landscape. The game asks you to rotate when you start.
-- 3D engine: [three.js](https://threejs.org) r128 (MIT licence), included in `public/vendor/`.
-
 ## 🙌 Credits
 
-Game created by **Sleek**. Multiplayer, phone controls and polish added in v2.
+Game created by **Sleek**.
